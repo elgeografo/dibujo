@@ -149,6 +149,8 @@ El talud de desmonte y el de terraplén tienen **pendientes distintas** y, por t
 
 [Ejemplo de explanada horizontal con terreno (Storyteller)](https://webserver02.leftcape.com/08_TEST/MJ/)
 
+[Visor 3D 4. Plataforma horizontal sobre una ladera: Línea de paso, planos de desmonte y terraplén, e intersección con el terreno, paso a paso.](https://carolinaechavarria.github.io/visores-planos-acotados/modelo_plataforma_horizontal_ladera.html)
+
 ## Material complementario
 
 <strong>Presentaciones de clase (Reveal.js)</strong>
